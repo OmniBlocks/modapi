@@ -16,5 +16,9 @@
       "onFail": "download"
     }
   },
-  "type": "module"
+  "type": "module",
+  "dependencies": {
+    "fastify": "^5.12.8",
+    "papaparse": "^5.7.1"
+  }
 }
