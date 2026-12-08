@@ -18,6 +18,7 @@
   },
   "type": "module",
   "dependencies": {
+    "dotenv": "^18.0.10",
     "fastify": "^5.12.8",
     "papaparse": "^5.7.1"
   }
